@@ -1,0 +1,53 @@
+#01 libsystem_kernel.dylib 0x1e70fb42c
+   → AnnouncementViewController.setupData() (in IMQATester) (AnnouncementViewController.swift:128)
+
+#02 libsystem_pthread.dylib 0x1fae9ac0c
+   → 0x0000000100007c0c (in IMQATester)
+
+#03 libsystem_c.dylib 0x1a5f9eba0
+   → assignWithCopy for DataStreamRequest.Stream (in IMQATester) (/<compiler-generated>:0)
+
+#04 libc++abi.dylib 0x1fadb8ca4
+   → <deduplicated_symbol> (in IMQATester) + 336
+
+#05 libc++abi.dylib 0x1fada8e5c
+   → 0x0000000100004e5c (in IMQATester)
+
+#06 libobjc.A.dylib 0x195f09e2c
+   → closure #1 in ChangeUserIDViewController.setupUI() (in IMQATester) (ChangeUserIDViewController.swift:77)
+
+#07 libc++abi.dylib 0x1fadb8068
+   → @objc RenderDataGeneraterViewController.viewWillDisappear(_:) (in IMQATester) (/<compiler-generated>:187)
+
+#08 libc++abi.dylib 0x1fadbb60c
+   → closure #5 in TapDataGeneraterViewController.setupAutoLayout() (in IMQATester) (TapDataGeneraterViewController.swift:232)
+
+#09 libobjc.A.dylib 0x195f05ea4
+   → specialized XHRViewController.delete404ButtonAction() (in IMQATester) (/<compiler-generated>:0)
+
+#10 CoreFoundation 0x19e00fd88
+   → DownloadTask.result.getter (in IMQATester) (Concurrency.swift:389)
+
+#11 GraphicsServices 0x1e2ec01a8
+   → 0x00000001000011a8 (in IMQATester)
+
+#12 UIKitCore 0x1a064890c
+   → 0x000000010040a90c (in IMQATester)
+
+#13 UIKitCore 0x1a06fc9d0
+   → 0x00000001004be9d0 (in IMQATester)
+
+#14 UIKitCore 0x1a0876384
+   → 0x0000000100638384 (in IMQATester)
+
+#15 IMQATester.debug.dylib 0x1019d86a8
+   → AnnouncementViewController.setupUI() (in IMQATester) (/<compiler-generated>:0)
+
+#16 IMQATester.debug.dylib 0x1019d8620
+   → AnnouncementViewController.setupUI() (in IMQATester) (AnnouncementViewController.swift:146)
+
+#17 IMQATester.debug.dylib 0x1019d89d0
+   → closure #2 in AnnouncementViewController.setupUI() (in IMQATester) (AnnouncementViewController.swift:156)
+
+#18 <unknown> 0x1c16c1e4c
+   ⚠️ 缺少地址字段，跳过

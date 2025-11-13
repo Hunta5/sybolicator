@@ -1,0 +1,20 @@
+[
+   "{\"instruction_addr\":8171533356,\"symbol_name\":\"__pthread_kill\",\"object_addr\":8171483136,\"object_name\":\"libsystem_kernel.dylib\",\"symbol_addr\":8171533348}",
+   "{\"object_addr\":8504553472,\"symbol_addr\":8504584960,\"object_name\":\"libsystem_pthread.dylib\",\"instruction_addr\":8504585228,\"symbol_name\":\"pthread_kill\"}",
+   "{\"object_addr\":7079104512,\"instruction_addr\":7079586720,\"object_name\":\"libsystem_c.dylib\",\"symbol_name\":\"abort\",\"symbol_addr\":7079586540}",
+   "{\"object_addr\":8503574528,\"symbol_addr\":8503659552,\"object_name\":\"libc++abi.dylib\",\"instruction_addr\":8503659684,\"symbol_name\":\"<redacted>\"}",
+   "{\"object_addr\":8503574528,\"instruction_addr\":8503594588,\"symbol_addr\":8503594240,\"object_name\":\"libc++abi.dylib\",\"symbol_name\":\"<redacted>\"}",
+   "{\"symbol_addr\":6810541468,\"object_name\":\"libobjc.A.dylib\",\"instruction_addr\":6810541612,\"symbol_name\":\"<redacted>\",\"object_addr\":6810337280}",
+   "{\"symbol_name\":\"<redacted>\",\"instruction_addr\":8503656552,\"object_addr\":8503574528,\"object_name\":\"libc++abi.dylib\",\"symbol_addr\":8503656536}",
+   "{\"instruction_addr\":8503670284,\"symbol_name\":\"__cxa_rethrow\",\"object_addr\":8503574528,\"symbol_addr\":8503670080,\"object_name\":\"libc++abi.dylib\"}",
+   "{\"object_addr\":6810337280,\"symbol_name\":\"objc_exception_rethrow\",\"object_name\":\"libobjc.A.dylib\",\"instruction_addr\":6810525348,\"symbol_addr\":6810525304}",
+   "{\"object_addr\":6945492992,\"symbol_addr\":6945831544,\"instruction_addr\":6945832328,\"symbol_name\":\"CFRunLoopRunSpecific\",\"object_name\":\"CoreFoundation\"}",
+   "{\"object_addr\":8102080512,\"object_name\":\"GraphicsServices\",\"instruction_addr\":8102085032,\"symbol_name\":\"GSEventRunModal\",\"symbol_addr\":8102084868}",
+   "{\"symbol_name\":\"<redacted>\",\"object_addr\":6981672960,\"object_name\":\"UIKitCore\",\"instruction_addr\":6985910540,\"symbol_addr\":6985909652}",
+   "{\"symbol_name\":\"UIApplicationMain\",\"instruction_addr\":6986648016,\"object_addr\":6981672960,\"object_name\":\"UIKitCore\",\"symbol_addr\":6986647676}",
+   "{\"object_name\":\"UIKitCore\",\"instruction_addr\":6988194692,\"symbol_name\":\"<redacted>\",\"object_addr\":6981672960,\"symbol_addr\":6988183668}",
+   "{\"instruction_addr\":4322068136,\"symbol_name\":\"static UIApplicationDelegate.main()\",\"object_name\":\"IMQATester.debug.dylib\",\"symbol_addr\":4322068016,\"object_addr\":4322017280}",
+   "{\"object_name\":\"IMQATester.debug.dylib\",\"symbol_addr\":4322067956,\"symbol_name\":\"static AppDelegate.$main()\",\"instruction_addr\":4322068000,\"object_addr\":4322017280}",
+   "{\"symbol_addr\":4322068916,\"object_addr\":4322017280,\"symbol_name\":\"main\",\"object_name\":\"IMQATester.debug.dylib\",\"instruction_addr\":4322068944}",
+   "{\"instruction_addr\":7540055628}"
+]

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IMQA Bridge Demo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      padding: 20px;
+      background: #f8f9fa;
+      color: #333;
+    }
+    button {
+      background-color: #007aff;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:active {
+      background-color: #005ecb;
+    }
+    #result {
+      margin-top: 20px;
+      padding: 15px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      min-height: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h1>IMQA Bridge Demo</h1>
+  <p>点击按钮调用 iOS 原生方法：</p>
+
+  <button id="btn">获取设备信息</button>
+
+  <div id="result">等待返回结果...</div>
+
+  <script>
+    window.IMQA = {
+      _callbacks: {},
+
+      callNative: function(action, data, callback) {
+        const callbackId = "cb_" + Date.now();
+        if (callback) {
+          this._callbacks[callbackId] = callback;
+        }
+
+        if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.IMQANative) {
+          window.webkit.messageHandlers.IMQANative.postMessage({
+            action: action,
+            data: data || {},
+            callbackId: callbackId
+          });
+        } else {
+          console.warn("⚠️ 当前环境未检测到 iOS 桥接对象 window.webkit.messageHandlers.imqaSDK");
+        }
+      },
+
+      onNativeCallback: function(callbackId, result) {
+        if (this._callbacks[callbackId]) {
+          this._callbacks[callbackId](result);
+          delete this._callbacks[callbackId]; // 一次性回调
+        }
+      }
+    };
+
+    document.getElementById("btn").addEventListener("click", function() {
+      document.getElementById("result").innerText = "调用中...";
+      window.IMQA.callNative("getIMQAInfo", {}, function(response) {
+        document.getElementById("result").innerText =
+          "📱 iOS 返回结果：\n" + JSON.stringify(response, null, 2);
+      });
+    });
+  </script>
+</body>
+</html>
